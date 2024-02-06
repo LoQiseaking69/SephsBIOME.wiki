@@ -7,17 +7,17 @@ Welcome to the SephsBiome Project Wiki 📘. This document serves as a comprehen
 [Provide a brief overview of the SephsBiome project, its goals 🎯, and its significance.]
 
 ## 📚 Table of Contents
-- 📖 Introduction
-- 🌟 Project Overview
-- 🧠 Neural Network Models
-- 🧬 Synthetic Data Generation
-- 🌀 Evolutionary Algorithms and Genetic Strategies
-- 🕹️ Simulation and Adaptability
-- 📄 Documentation and Strategic Development
-- ⚙️ GitHub Workflows, Docker, and Scripts
-- ✅ Unit Tests
-- 🚀 Getting Started
-- 🤝 Contributing
+- [📖 Introduction](https://github.com/LoQiseaking69/SephsBIOME/blob/master/README.md)
+- [🌟 Project Overview](/path/to/overview_readme.md)
+- [🧠 Neural Network Models](https://github.com/LoQiseaking69/SephsBIOME/blob/master/Docs/Model/Versions/README.md)
+- [🧬 Synthetic Data Generation](https://github.com/LoQiseaking69/SephsBIOME/blob/master/Docs/Model/Tests/README.md)
+- [🌀 Evolutionary Algorithms and Genetic Strategies](https://github.com/LoQiseaking69/SephsBIOME/blob/master/src/README.md)
+- [🕹️ Simulation and Adaptability](/path/to/simulation_adaptability_readme.md)
+- [📄 Documentation and Strategic Development](/path/to/documentation_development_readme.md)
+- [⚙️ GitHub Workflows, Docker, and Scripts](/path/to/github_workflows_readme.md)
+- [✅ Unit Tests](/path/to/unit_tests_readme.md)
+- [🚀 Getting Started](/path/to/getting_started_readme.md)
+- [🤝 Contributing](/path/to/contributing_readme.md)
 
 ## 🧠 Neural Network Models
 [Details about the custom neural network architectures and layers defined in 'neural_network.py']
