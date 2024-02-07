@@ -4,7 +4,7 @@
 Welcome to the SephsBiome Project Wiki 📘. This document serves as a comprehensive guide and reference for the SephsBiome project. Here, you'll find detailed information about the project's architecture, components, and usage.
 
 ## 🌟 Project Overview
-[Provide a brief overview of the SephsBiome project, its goals 🎯, and its significance.]
+Seph's Biome is an ongoing endeavor to create a cutting-edge robotic operating system at the intersection of robotics, computer science, and evolutionary biology. Initially Inspired by David Miller's bioSim project and Stephen D’Ascoli's thesis on symbolic Boolean regression, this project delves into the world of artificial evolution, aiming to replicate and analyze complex biological behaviors within a computational framework.
 
 ## 📚 Table of Contents
 - [📖 Introduction](https://github.com/LoQiseaking69/SephsBIOME/blob/master/Docs/Misc/wikiREADME.md)
